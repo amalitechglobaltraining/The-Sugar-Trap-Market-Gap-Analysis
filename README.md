@@ -99,16 +99,16 @@ You have the flexibility to choose your development environment:
 Please edit this `README.md` file in your forked repository to include the following three sections at the top:
 
 ### A. The Executive Summary
-* A 3-5 sentence summary of your findings.
+* After analyzing over 200,000 products from the Open Food Facts dataset, we identified a significant "Sugar Trap" in the snack market. While the "Sweet Biscuits" and "Snack Bars" categories are oversaturated with high-sugar offerings, a clear Blue Ocean exists in the Savory Snacks category. We recommend developing a product with more than 15g Protein and less than 5g Sugar per 100g. Using Pea and Peanut proteins will allow for a high-fiber profile (avg. 4.07g), providing a superior health profile compared to sugary competitors.
 
 ### B. Project Links
-* **Link to Notebook:** (e.g., Google Colab, etc.). *Ensure sharing permissions are set to "Anyone with the link can view".*
-* **Link to Dashboard:** (e.g., Tableau Public / Power BI Web, etc.).
-* **Link to Presentation:** A link to a short slide deck (PDF, PPT) AND (Optional) a 2-minute video walkthrough (YouTube) explaining your results.
+* **Link to Notebook:** https://colab.research.google.com/drive/1I3hS2eMUQrAduJwXbcx85KbwwJa_6AZN?usp=sharing*
+* **Link to Dashboard:** https://lookerstudio.google.com/reporting/db345acf-60c0-4f20-9cfa-24b3bb4dcbb8
+* **Link to Presentation:** https://docs.google.com/presentation/d/1ENdGeEoLcxgZzfNhWZOpN8NYCVNGfOEWGFSvF2pe8e4/edit?usp=sharing
 
 ### C. Technical Explanation
-* Briefly explain how you handled the "Data Cleaning".
-* Explain your "Candidate's Choice" addition.
+* Data Cleaning: I handled the 3GB dataset by streaming it in chunks to prevent RAM crashes. I removed products with null nutritional values and filtered out outliers (values outside 0-100g per 100g).
+* Candidate's Choice: I chose to analyze Fiber Content. Beyond protein, fiber is a key driver of satiety and metabolic health. Our analysis proved that the "Healthy Winners" in the market contain 21% more fiber than high-sugar snacks, strengthening the business case for a high-fiber, high-protein savory snack.
 
 **Important Note on Code Submission:**
 * Upload your `.ipynb` notebook file to the repo.
